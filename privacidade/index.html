@@ -34,16 +34,16 @@
     <p>Nas contas Professional, a revenda decide quais dados dos seus clientes cadastra. Para esses dados, a HS Consultoria atua em nome da revenda.</p>
     <h2>2. Dados que usamos</h2>
     <ul>
-      <li>Conta: nome, e-mail, senha (guardada de forma criptografada pelo serviço de autenticação, nunca em texto aberto), tipo de plano e situação e validade do acesso.</li>
+      <li>Conta: nome, número do celular, e-mail (nas contas antigas ou de recuperação), senha (guardada de forma criptografada pelo serviço de autenticação, nunca em texto aberto) e tipo de conta (Cliente, Revenda ou Distribuidora).</li>
       <li>Aparelhos: identificação do celular ou computador autorizado, versão do aplicativo e data do último acesso. No celular, também o código de notificações do aparelho, usado só para enviar os avisos do app.</li>
-      <li>Drones e voos: número de série e modelo dos drones, dados técnicos dos LOGs (motores, baterias, RTK, pulverização, terreno e energia), nota de saúde, data, hora e local do voo (coordenadas registradas pelo próprio drone) e as análises e laudos que você salva.</li>
+      <li>Drones e voos: número de série e modelo dos drones, situação e validade da licença de cada drone, dados técnicos dos LOGs (motores, baterias, RTK, pulverização, terreno e energia), nota de saúde, data, hora e local do voo (coordenadas registradas pelo próprio drone) e as análises e laudos que você salva.</li>
       <li>Clientes e manutenção (contas Professional): cadastro dos clientes da revenda (como nome, telefone, e-mail, cidade e localização), drones, ordens de serviço, peças, valores, parcelas e estoque.</li>
       <li>Arquivos que você escolhe anexar: logotipos, fotos e PDFs. Os arquivos de LOG são lidos no próprio aparelho; na nuvem ficam o resumo técnico, a nota de saúde e as análises que você salva.</li>
     </ul>
     <p>O aplicativo não coleta dados de cartão ou de pagamento, não exibe publicidade e não rastreia você em outros apps ou sites.</p>
     <h2>3. Para que usamos</h2>
     <ul>
-      <li>Entrar na conta, manter a sessão e proteger o acesso.</li>
+      <li>Criar a conta e confirmar o número do celular, entrar na conta, manter a sessão e proteger o acesso.</li>
       <li>Analisar os LOGs, calcular a saúde dos drones, gerar laudos e guardar o histórico.</li>
       <li>Enviar notificações de saúde salva, manutenção, convites e check-ups atrasados.</li>
       <li>Ligar a conta do Operador à revenda, quando o Operador aceita o convite.</li>
@@ -56,7 +56,8 @@
     <ul>
       <li>Supabase: banco de dados, autenticação e arquivos, em servidores nos Estados Unidos.</li>
       <li>Apple e Google: entrega das notificações no iPhone e no Android.</li>
-      <li>OpenAI: somente quando você usa a Análise com IA, recebe os dados técnicos do LOG necessários para escrever a análise.</li>
+      <li>Anthropic (Claude): somente quando você usa a Análise com IA, recebe os dados técnicos do LOG necessários para escrever a análise. O LOG bruto não é enviado.</li>
+      <li>Twilio: envio do código por SMS que confirma o número do celular ao criar a conta, trocar o número ou recuperar a senha.</li>
       <li>Google Maps: exibição de mapas de voo e de endereços.</li>
       <li>Nuvem do fabricante do drone: consulta de registros do equipamento pelo número de série, quando você pede o Device log.</li>
       <li>Revenda vinculada: depois que você aceita o vínculo, a revenda vê seus drones, a saúde e as análises compartilhadas. Para desfazer o vínculo, fale com o suporte.</li>
@@ -69,7 +70,7 @@
     <h2>7. Seus direitos</h2>
     <p>Pela LGPD, você pode pedir a confirmação de que tratamos seus dados, o acesso a eles, a correção, a anonimização, o bloqueio ou a eliminação, a portabilidade, a informação sobre com quem compartilhamos e a revogação de uma permissão. Faça o pedido pelo WhatsApp (41) 99148-0603. Respondemos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
     <h2>8. Como excluir sua conta</h2>
-    <p>Peça a exclusão pelo WhatsApp (41) 99148-0603, a partir do telefone ou do e-mail ligado à conta. Depois de confirmar a identidade, excluímos a conta e os dados ligados a ela em até 15 dias. A exclusão é definitiva. Numa conta Professional, os clientes, drones e ordens de serviço da revenda são excluídos junto.</p>
+    <p>No aplicativo, abra o menu da conta, entre em “Celular, senha e segurança” e use “Excluir minha conta”: a conta e o acesso de todos os aparelhos são apagados na hora, e os drones ficam livres para o próximo dono. Se preferir, peça a exclusão pelo WhatsApp (41) 99148-0603, a partir do telefone ou do e-mail ligado à conta; depois de confirmar a identidade, excluímos a conta e os dados ligados a ela em até 15 dias. A exclusão é definitiva. Numa conta Professional, os clientes, drones e ordens de serviço da revenda são excluídos junto.</p>
     <h2>9. Permissões do aparelho</h2>
     <ul>
       <li>Notificações: avisos de saúde, manutenção e convites.</li>
@@ -83,7 +84,7 @@
     <p>O HS Analyzer é uma ferramenta profissional para maiores de 18 anos e não é destinado a crianças ou adolescentes.</p>
     <h2>12. Mudanças nesta política</h2>
     <p>Podemos atualizar esta política. A versão em vigor fica no aplicativo e em <a href="https://hyagoalves05-ship-it.github.io/hs-log-analyzer-updates/privacidade/">https://hyagoalves05-ship-it.github.io/hs-log-analyzer-updates/privacidade/</a>, sempre com a data da última atualização.</p>
-    <p class="updated">Última atualização: 22 de novembro de 2026. Suporte: <a href="https://hyagoalves05-ship-it.github.io/hs-log-analyzer-updates/suporte/">https://hyagoalves05-ship-it.github.io/hs-log-analyzer-updates/suporte/</a></p>
+    <p class="updated">Última atualização: 23 de dezembro de 2026. Suporte: <a href="https://hyagoalves05-ship-it.github.io/hs-log-analyzer-updates/suporte/">https://hyagoalves05-ship-it.github.io/hs-log-analyzer-updates/suporte/</a></p>
   </main>
 </body>
 </html>
