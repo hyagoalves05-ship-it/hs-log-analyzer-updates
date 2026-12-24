@@ -1,11 +1,11 @@
 {
-  "version": "0.70.6",
-  "versionCode": 70006,
-  "notes": "HS LOG Analyzer Android v0.70.6 — paridade com a base Desktop e atualização online.",
-  "downloadUrl": "https://github.com/hyagoalves05-ship-it/hs-log-analyzer-updates/releases/download/android-v0.70.6/HS-LOG-Analyzer-Android-v0.70.6.apk",
-  "assetName": "HS-LOG-Analyzer-Android-v0.70.6.apk",
-  "sha256": "6b37464433e065ee5471b179c7072dc92e2af60f9eae8211b56d775ea7d7f9a5",
-  "size": 21239598,
+  "version": "0.70.7",
+  "versionCode": 70007,
+  "notes": "HS LOG Analyzer Android v0.70.7 — paridade com a base Desktop e atualização online.",
+  "downloadUrl": "https://github.com/hyagoalves05-ship-it/hs-log-analyzer-updates/releases/download/android-v0.70.7/HS-LOG-Analyzer-Android-v0.70.7.apk",
+  "assetName": "HS-LOG-Analyzer-Android-v0.70.7.apk",
+  "sha256": "8fa24d8fb5d3861e92b9e92460379ec60527eb099b1405223cf412a81cba5819",
+  "size": 21264174,
   "minSdkVersion": 24,
-  "publishedAt": "2026-12-23T16:26:11.382Z"
+  "publishedAt": "2026-12-24T12:42:23.436Z"
 }
